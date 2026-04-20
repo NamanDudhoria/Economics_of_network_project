@@ -1,0 +1,3795 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-04-20">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="full_ticker" type="string" />
+      <attribute id="1" title="sector" type="string" />
+      <attribute id="2" title="sector_colour" type="string" />
+      <attribute id="3" title="network_community" type="long" />
+      <attribute id="4" title="kmeans_cluster" type="long" />
+      <attribute id="5" title="hierarch_cluster" type="long" />
+      <attribute id="6" title="raw_degree" type="double" />
+      <attribute id="7" title="degree_centrality" type="double" />
+      <attribute id="8" title="betweenness_centrality" type="double" />
+      <attribute id="9" title="closeness_centrality" type="double" />
+      <attribute id="10" title="eigenvector_centrality" type="double" />
+      <attribute id="11" title="clustering_coeff" type="double" />
+    </attributes>
+    <nodes>
+      <node id="HDFCBANK.NS" label="HDFCBANK">
+        <attvalues>
+          <attvalue for="0" value="HDFCBANK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.000734" />
+          <attvalue for="9" value="0.029735" />
+          <attvalue for="10" value="7e-05" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ICICIBANK.NS" label="ICICIBANK">
+        <attvalues>
+          <attvalue for="0" value="ICICIBANK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.02193" />
+          <attvalue for="8" value="0.001391" />
+          <attvalue for="9" value="0.041771" />
+          <attvalue for="10" value="0.000414" />
+          <attvalue for="11" value="0.43874" />
+        </attvalues>
+      </node>
+      <node id="KOTAKBANK.NS" label="KOTAKBANK">
+        <attvalues>
+          <attvalue for="0" value="KOTAKBANK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.022492" />
+          <attvalue for="10" value="1.1e-05" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AXISBANK.NS" label="AXISBANK">
+        <attvalues>
+          <attvalue for="0" value="AXISBANK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.02193" />
+          <attvalue for="8" value="0.000116" />
+          <attvalue for="9" value="0.04279" />
+          <attvalue for="10" value="0.000452" />
+          <attvalue for="11" value="0.573683" />
+        </attvalues>
+      </node>
+      <node id="SBIN.NS" label="SBIN">
+        <attvalues>
+          <attvalue for="0" value="SBIN.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="9.0" />
+          <attvalue for="7" value="0.039474" />
+          <attvalue for="8" value="0.001546" />
+          <attvalue for="9" value="0.0516" />
+          <attvalue for="10" value="0.00075" />
+          <attvalue for="11" value="0.306534" />
+        </attvalues>
+      </node>
+      <node id="INDUSINDBK.NS" label="INDUSINDBK">
+        <attvalues>
+          <attvalue for="0" value="INDUSINDBK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.017544" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.039872" />
+          <attvalue for="10" value="0.000378" />
+          <attvalue for="11" value="0.704326" />
+        </attvalues>
+      </node>
+      <node id="FEDERALBNK.NS" label="FEDERALBNK">
+        <attvalues>
+          <attvalue for="0" value="FEDERALBNK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="11.0" />
+          <attvalue for="7" value="0.048246" />
+          <attvalue for="8" value="0.003942" />
+          <attvalue for="9" value="0.054825" />
+          <attvalue for="10" value="0.000763" />
+          <attvalue for="11" value="0.197816" />
+        </attvalues>
+      </node>
+      <node id="BANDHANBNK.NS" label="BANDHANBNK">
+        <attvalues>
+          <attvalue for="0" value="BANDHANBNK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0344" />
+          <attvalue for="10" value="0.000121" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="IDFCFIRSTB.NS" label="IDFCFIRSTB">
+        <attvalues>
+          <attvalue for="0" value="IDFCFIRSTB.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0344" />
+          <attvalue for="10" value="0.000132" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AUBANK.NS" label="AUBANK">
+        <attvalues>
+          <attvalue for="0" value="AUBANK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BANKBARODA.NS" label="BANKBARODA">
+        <attvalues>
+          <attvalue for="0" value="BANKBARODA.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.030702" />
+          <attvalue for="8" value="0.000309" />
+          <attvalue for="9" value="0.044984" />
+          <attvalue for="10" value="0.000686" />
+          <attvalue for="11" value="0.442706" />
+        </attvalues>
+      </node>
+      <node id="CANBK.NS" label="CANBK">
+        <attvalues>
+          <attvalue for="0" value="CANBK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.02193" />
+          <attvalue for="8" value="0.000464" />
+          <attvalue for="9" value="0.0408" />
+          <attvalue for="10" value="0.000573" />
+          <attvalue for="11" value="0.624808" />
+        </attvalues>
+      </node>
+      <node id="BANKINDIA.NS" label="BANKINDIA">
+        <attvalues>
+          <attvalue for="0" value="BANKINDIA.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="3.0" />
+          <attvalue for="7" value="0.013158" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.031328" />
+          <attvalue for="10" value="0.000282" />
+          <attvalue for="11" value="0.763212" />
+        </attvalues>
+      </node>
+      <node id="PNB.NS" label="PNB">
+        <attvalues>
+          <attvalue for="0" value="PNB.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.026316" />
+          <attvalue for="8" value="0.000464" />
+          <attvalue for="9" value="0.041771" />
+          <attvalue for="10" value="0.000604" />
+          <attvalue for="11" value="0.516407" />
+        </attvalues>
+      </node>
+      <node id="UNIONBANK.NS" label="UNIONBANK">
+        <attvalues>
+          <attvalue for="0" value="UNIONBANK.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.017544" />
+          <attvalue for="8" value="3.9e-05" />
+          <attvalue for="9" value="0.031898" />
+          <attvalue for="10" value="0.000383" />
+          <attvalue for="11" value="0.655007" />
+        </attvalues>
+      </node>
+      <node id="BAJFINANCE.NS" label="BAJFINANCE">
+        <attvalues>
+          <attvalue for="0" value="BAJFINANCE.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="7" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.000734" />
+          <attvalue for="9" value="0.035804" />
+          <attvalue for="10" value="0.00012" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BAJAJFINSV.NS" label="BAJAJFINSV">
+        <attvalues>
+          <attvalue for="0" value="BAJAJFINSV.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="7" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0258" />
+          <attvalue for="10" value="2.5e-05" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CHOLAFIN.NS" label="CHOLAFIN">
+        <attvalues>
+          <attvalue for="0" value="CHOLAFIN.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.023084" />
+          <attvalue for="10" value="1.1e-05" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MUTHOOTFIN.NS" label="MUTHOOTFIN">
+        <attvalues>
+          <attvalue for="0" value="MUTHOOTFIN.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="8" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LICHSGFIN.NS" label="LICHSGFIN">
+        <attvalues>
+          <attvalue for="0" value="LICHSGFIN.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.02193" />
+          <attvalue for="8" value="0.001507" />
+          <attvalue for="9" value="0.04386" />
+          <attvalue for="10" value="0.000429" />
+          <attvalue for="11" value="0.35194" />
+        </attvalues>
+      </node>
+      <node id="MANAPPURAM.NS" label="MANAPPURAM">
+        <attvalues>
+          <attvalue for="0" value="MANAPPURAM.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="8" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SHRIRAMFIN.NS" label="SHRIRAMFIN">
+        <attvalues>
+          <attvalue for="0" value="SHRIRAMFIN.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="23" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="POONAWALLA.NS" label="POONAWALLA">
+        <attvalues>
+          <attvalue for="0" value="POONAWALLA.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="24" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ABCAPITAL.NS" label="ABCAPITAL">
+        <attvalues>
+          <attvalue for="0" value="ABCAPITAL.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="M&amp;MFIN.NS" label="M&amp;MFIN">
+        <attvalues>
+          <attvalue for="0" value="M&amp;MFIN.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="0" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.000734" />
+          <attvalue for="9" value="0.030779" />
+          <attvalue for="10" value="7e-05" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HDFCLIFE.NS" label="HDFCLIFE">
+        <attvalues>
+          <attvalue for="0" value="HDFCLIFE.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="26" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SBILIFE.NS" label="SBILIFE">
+        <attvalues>
+          <attvalue for="0" value="SBILIFE.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="27" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ICICIPRULI.NS" label="ICICIPRULI">
+        <attvalues>
+          <attvalue for="0" value="ICICIPRULI.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="28" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GICRE.NS" label="GICRE">
+        <attvalues>
+          <attvalue for="0" value="GICRE.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="9" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NIACL.NS" label="NIACL">
+        <attvalues>
+          <attvalue for="0" value="NIACL.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="9" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BSE.NS" label="BSE">
+        <attvalues>
+          <attvalue for="0" value="BSE.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="10" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CDSL.NS" label="CDSL">
+        <attvalues>
+          <attvalue for="0" value="CDSL.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="10" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CREDITACC.NS" label="CREDITACC">
+        <attvalues>
+          <attvalue for="0" value="CREDITACC.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="29" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AAVAS.NS" label="AAVAS">
+        <attvalues>
+          <attvalue for="0" value="AAVAS.NS" />
+          <attvalue for="1" value="Financial Services" />
+          <attvalue for="2" value="#9B59B6" />
+          <attvalue for="3" value="30" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TCS.NS" label="TCS">
+        <attvalues>
+          <attvalue for="0" value="TCS.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.011696" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.699547" />
+        </attvalues>
+      </node>
+      <node id="INFY.NS" label="INFY">
+        <attvalues>
+          <attvalue for="0" value="INFY.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="3.0" />
+          <attvalue for="7" value="0.013158" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.014035" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.467564" />
+        </attvalues>
+      </node>
+      <node id="HCLTECH.NS" label="HCLTECH">
+        <attvalues>
+          <attvalue for="0" value="HCLTECH.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.017544" />
+          <attvalue for="8" value="0.000155" />
+          <attvalue for="9" value="0.017544" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.233782" />
+        </attvalues>
+      </node>
+      <node id="WIPRO.NS" label="WIPRO">
+        <attvalues>
+          <attvalue for="0" value="WIPRO.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.011696" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.703144" />
+        </attvalues>
+      </node>
+      <node id="TECHM.NS" label="TECHM">
+        <attvalues>
+          <attvalue for="0" value="TECHM.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="3" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.010025" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LTIM.NS" label="LTIM">
+        <attvalues>
+          <attvalue for="0" value="LTIM.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="31" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MPHASIS.NS" label="MPHASIS">
+        <attvalues>
+          <attvalue for="0" value="MPHASIS.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="32" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PERSISTENT.NS" label="PERSISTENT">
+        <attvalues>
+          <attvalue for="0" value="PERSISTENT.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="33" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="OFSS.NS" label="OFSS">
+        <attvalues>
+          <attvalue for="0" value="OFSS.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="34" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CYIENT.NS" label="CYIENT">
+        <attvalues>
+          <attvalue for="0" value="CYIENT.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="35" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KPITTECH.NS" label="KPITTECH">
+        <attvalues>
+          <attvalue for="0" value="KPITTECH.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="36" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TATAELXSI.NS" label="TATAELXSI">
+        <attvalues>
+          <attvalue for="0" value="TATAELXSI.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="37" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LTTS.NS" label="LTTS">
+        <attvalues>
+          <attvalue for="0" value="LTTS.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="38" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BSOFT.NS" label="BSOFT">
+        <attvalues>
+          <attvalue for="0" value="BSOFT.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="39" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AFFLE.NS" label="AFFLE">
+        <attvalues>
+          <attvalue for="0" value="AFFLE.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="40" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="INTELLECT.NS" label="INTELLECT">
+        <attvalues>
+          <attvalue for="0" value="INTELLECT.NS" />
+          <attvalue for="1" value="Information Technology" />
+          <attvalue for="2" value="#2980B9" />
+          <attvalue for="3" value="41" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HINDUNILVR.NS" label="HINDUNILVR">
+        <attvalues>
+          <attvalue for="0" value="HINDUNILVR.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="42" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ITC.NS" label="ITC">
+        <attvalues>
+          <attvalue for="0" value="ITC.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="43" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NESTLEIND.NS" label="NESTLEIND">
+        <attvalues>
+          <attvalue for="0" value="NESTLEIND.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="44" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BRITANNIA.NS" label="BRITANNIA">
+        <attvalues>
+          <attvalue for="0" value="BRITANNIA.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="45" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DABUR.NS" label="DABUR">
+        <attvalues>
+          <attvalue for="0" value="DABUR.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="46" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MARICO.NS" label="MARICO">
+        <attvalues>
+          <attvalue for="0" value="MARICO.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="47" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GODREJCP.NS" label="GODREJCP">
+        <attvalues>
+          <attvalue for="0" value="GODREJCP.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="48" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="COLPAL.NS" label="COLPAL">
+        <attvalues>
+          <attvalue for="0" value="COLPAL.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="49" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="EMAMILTD.NS" label="EMAMILTD">
+        <attvalues>
+          <attvalue for="0" value="EMAMILTD.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="50" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TATACONSUM.NS" label="TATACONSUM">
+        <attvalues>
+          <attvalue for="0" value="TATACONSUM.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="51" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="RADICO.NS" label="RADICO">
+        <attvalues>
+          <attvalue for="0" value="RADICO.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="52" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BALRAMCHIN.NS" label="BALRAMCHIN">
+        <attvalues>
+          <attvalue for="0" value="BALRAMCHIN.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DMART.NS" label="DMART">
+        <attvalues>
+          <attvalue for="0" value="DMART.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="54" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AVANTIFEED.NS" label="AVANTIFEED">
+        <attvalues>
+          <attvalue for="0" value="AVANTIFEED.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="55" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CCL.NS" label="CCL">
+        <attvalues>
+          <attvalue for="0" value="CCL.NS" />
+          <attvalue for="1" value="FMCG" />
+          <attvalue for="2" value="#1ABC9C" />
+          <attvalue for="3" value="56" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SUNPHARMA.NS" label="SUNPHARMA">
+        <attvalues>
+          <attvalue for="0" value="SUNPHARMA.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="57" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DRREDDY.NS" label="DRREDDY">
+        <attvalues>
+          <attvalue for="0" value="DRREDDY.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.007018" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CIPLA.NS" label="CIPLA">
+        <attvalues>
+          <attvalue for="0" value="CIPLA.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.000116" />
+          <attvalue for="9" value="0.010025" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DIVISLAB.NS" label="DIVISLAB">
+        <attvalues>
+          <attvalue for="0" value="DIVISLAB.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="58" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AUROPHARMA.NS" label="AUROPHARMA">
+        <attvalues>
+          <attvalue for="0" value="AUROPHARMA.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.000116" />
+          <attvalue for="9" value="0.010025" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TORNTPHARM.NS" label="TORNTPHARM">
+        <attvalues>
+          <attvalue for="0" value="TORNTPHARM.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="59" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ALKEM.NS" label="ALKEM">
+        <attvalues>
+          <attvalue for="0" value="ALKEM.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="60" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LUPIN.NS" label="LUPIN">
+        <attvalues>
+          <attvalue for="0" value="LUPIN.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.000155" />
+          <attvalue for="9" value="0.011696" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BIOCON.NS" label="BIOCON">
+        <attvalues>
+          <attvalue for="0" value="BIOCON.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="61" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GLENMARK.NS" label="GLENMARK">
+        <attvalues>
+          <attvalue for="0" value="GLENMARK.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="4" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.007018" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="APOLLOHOSP.NS" label="APOLLOHOSP">
+        <attvalues>
+          <attvalue for="0" value="APOLLOHOSP.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="62" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="FORTIS.NS" label="FORTIS">
+        <attvalues>
+          <attvalue for="0" value="FORTIS.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="63" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ASTERDM.NS" label="ASTERDM">
+        <attvalues>
+          <attvalue for="0" value="ASTERDM.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="64" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LALPATHLAB.NS" label="LALPATHLAB">
+        <attvalues>
+          <attvalue for="0" value="LALPATHLAB.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="65" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="METROPOLIS.NS" label="METROPOLIS">
+        <attvalues>
+          <attvalue for="0" value="METROPOLIS.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="66" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="THYROCARE.NS" label="THYROCARE">
+        <attvalues>
+          <attvalue for="0" value="THYROCARE.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="67" />
+          <attvalue for="4" value="0" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AJANTPHARM.NS" label="AJANTPHARM">
+        <attvalues>
+          <attvalue for="0" value="AJANTPHARM.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="68" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ABBOTINDIA.NS" label="ABBOTINDIA">
+        <attvalues>
+          <attvalue for="0" value="ABBOTINDIA.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="69" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GRANULES.NS" label="GRANULES">
+        <attvalues>
+          <attvalue for="0" value="GRANULES.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="70" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CAPLIPOINT.NS" label="CAPLIPOINT">
+        <attvalues>
+          <attvalue for="0" value="CAPLIPOINT.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="71" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ERIS.NS" label="ERIS">
+        <attvalues>
+          <attvalue for="0" value="ERIS.NS" />
+          <attvalue for="1" value="Healthcare" />
+          <attvalue for="2" value="#27AE60" />
+          <attvalue for="3" value="72" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BAJAJ-AUTO.NS" label="BAJAJ-AUTO">
+        <attvalues>
+          <attvalue for="0" value="BAJAJ-AUTO.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="11" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HEROMOTOCO.NS" label="HEROMOTOCO">
+        <attvalues>
+          <attvalue for="0" value="HEROMOTOCO.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="11" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="EICHERMOT.NS" label="EICHERMOT">
+        <attvalues>
+          <attvalue for="0" value="EICHERMOT.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="73" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MARUTI.NS" label="MARUTI">
+        <attvalues>
+          <attvalue for="0" value="MARUTI.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="74" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="M&amp;M.NS" label="M&amp;M">
+        <attvalues>
+          <attvalue for="0" value="M&amp;M.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="75" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ASHOKLEY.NS" label="ASHOKLEY">
+        <attvalues>
+          <attvalue for="0" value="ASHOKLEY.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="12" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ESCORTS.NS" label="ESCORTS">
+        <attvalues>
+          <attvalue for="0" value="ESCORTS.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="76" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BOSCHLTD.NS" label="BOSCHLTD">
+        <attvalues>
+          <attvalue for="0" value="BOSCHLTD.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="77" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MOTHERSON.NS" label="MOTHERSON">
+        <attvalues>
+          <attvalue for="0" value="MOTHERSON.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="78" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BHARATFORG.NS" label="BHARATFORG">
+        <attvalues>
+          <attvalue for="0" value="BHARATFORG.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="12" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="APOLLOTYRE.NS" label="APOLLOTYRE">
+        <attvalues>
+          <attvalue for="0" value="APOLLOTYRE.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="13" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CEATLTD.NS" label="CEATLTD">
+        <attvalues>
+          <attvalue for="0" value="CEATLTD.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="79" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BALKRISIND.NS" label="BALKRISIND">
+        <attvalues>
+          <attvalue for="0" value="BALKRISIND.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ENDURANCE.NS" label="ENDURANCE">
+        <attvalues>
+          <attvalue for="0" value="ENDURANCE.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="81" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="EXIDEIND.NS" label="EXIDEIND">
+        <attvalues>
+          <attvalue for="0" value="EXIDEIND.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="13" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TIINDIA.NS" label="TIINDIA">
+        <attvalues>
+          <attvalue for="0" value="TIINDIA.NS" />
+          <attvalue for="1" value="Automobile" />
+          <attvalue for="2" value="#F39C12" />
+          <attvalue for="3" value="82" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LT.NS" label="LT">
+        <attvalues>
+          <attvalue for="0" value="LT.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="83" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SIEMENS.NS" label="SIEMENS">
+        <attvalues>
+          <attvalue for="0" value="SIEMENS.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="84" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ABB.NS" label="ABB">
+        <attvalues>
+          <attvalue for="0" value="ABB.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="85" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BHEL.NS" label="BHEL">
+        <attvalues>
+          <attvalue for="0" value="BHEL.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="86" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CGPOWER.NS" label="CGPOWER">
+        <attvalues>
+          <attvalue for="0" value="CGPOWER.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="87" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HAL.NS" label="HAL">
+        <attvalues>
+          <attvalue for="0" value="HAL.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="14" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BEL.NS" label="BEL">
+        <attvalues>
+          <attvalue for="0" value="BEL.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="88" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BDL.NS" label="BDL">
+        <attvalues>
+          <attvalue for="0" value="BDL.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="14" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GRSE.NS" label="GRSE">
+        <attvalues>
+          <attvalue for="0" value="GRSE.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="89" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="COCHINSHIP.NS" label="COCHINSHIP">
+        <attvalues>
+          <attvalue for="0" value="COCHINSHIP.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="90" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CUMMINSIND.NS" label="CUMMINSIND">
+        <attvalues>
+          <attvalue for="0" value="CUMMINSIND.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="91" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="THERMAX.NS" label="THERMAX">
+        <attvalues>
+          <attvalue for="0" value="THERMAX.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="92" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="VOLTAS.NS" label="VOLTAS">
+        <attvalues>
+          <attvalue for="0" value="VOLTAS.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="93" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HONAUT.NS" label="HONAUT">
+        <attvalues>
+          <attvalue for="0" value="HONAUT.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="94" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AIAENG.NS" label="AIAENG">
+        <attvalues>
+          <attvalue for="0" value="AIAENG.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="95" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HAVELLS.NS" label="HAVELLS">
+        <attvalues>
+          <attvalue for="0" value="HAVELLS.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="96" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="POLYCAB.NS" label="POLYCAB">
+        <attvalues>
+          <attvalue for="0" value="POLYCAB.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="97" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="KEI.NS" label="KEI">
+        <attvalues>
+          <attvalue for="0" value="KEI.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="98" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="RVNL.NS" label="RVNL">
+        <attvalues>
+          <attvalue for="0" value="RVNL.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="99" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="APLAPOLLO.NS" label="APLAPOLLO">
+        <attvalues>
+          <attvalue for="0" value="APLAPOLLO.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="100" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ASTRAL.NS" label="ASTRAL">
+        <attvalues>
+          <attvalue for="0" value="ASTRAL.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="101" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SUPREMEIND.NS" label="SUPREMEIND">
+        <attvalues>
+          <attvalue for="0" value="SUPREMEIND.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="102" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BEML.NS" label="BEML">
+        <attvalues>
+          <attvalue for="0" value="BEML.NS" />
+          <attvalue for="1" value="Capital Goods" />
+          <attvalue for="2" value="#E74C3C" />
+          <attvalue for="3" value="103" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="RELIANCE.NS" label="RELIANCE">
+        <attvalues>
+          <attvalue for="0" value="RELIANCE.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="104" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ONGC.NS" label="ONGC">
+        <attvalues>
+          <attvalue for="0" value="ONGC.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="3.0" />
+          <attvalue for="7" value="0.013158" />
+          <attvalue for="8" value="0.000116" />
+          <attvalue for="9" value="0.017909" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.498033" />
+        </attvalues>
+      </node>
+      <node id="OIL.NS" label="OIL">
+        <attvalues>
+          <attvalue for="0" value="OIL.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="105" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BPCL.NS" label="BPCL">
+        <attvalues>
+          <attvalue for="0" value="BPCL.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.014327" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.809767" />
+        </attvalues>
+      </node>
+      <node id="HINDPETRO.NS" label="HINDPETRO">
+        <attvalues>
+          <attvalue for="0" value="HINDPETRO.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.014327" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.809767" />
+        </attvalues>
+      </node>
+      <node id="IOC.NS" label="IOC">
+        <attvalues>
+          <attvalue for="0" value="IOC.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.02193" />
+          <attvalue for="8" value="0.000386" />
+          <attvalue for="9" value="0.021491" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.230387" />
+        </attvalues>
+      </node>
+      <node id="MRPL.NS" label="MRPL">
+        <attvalues>
+          <attvalue for="0" value="MRPL.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="106" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CHENNPETRO.NS" label="CHENNPETRO">
+        <attvalues>
+          <attvalue for="0" value="CHENNPETRO.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="107" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GAIL.NS" label="GAIL">
+        <attvalues>
+          <attvalue for="0" value="GAIL.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.014327" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.744051" />
+        </attvalues>
+      </node>
+      <node id="IGL.NS" label="IGL">
+        <attvalues>
+          <attvalue for="0" value="IGL.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="15" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MGL.NS" label="MGL">
+        <attvalues>
+          <attvalue for="0" value="MGL.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="15" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GUJGASLTD.NS" label="GUJGASLTD">
+        <attvalues>
+          <attvalue for="0" value="GUJGASLTD.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="108" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GSPL.NS" label="GSPL">
+        <attvalues>
+          <attvalue for="0" value="GSPL.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="109" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ATGL.NS" label="ATGL">
+        <attvalues>
+          <attvalue for="0" value="ATGL.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="110" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CASTROLIND.NS" label="CASTROLIND">
+        <attvalues>
+          <attvalue for="0" value="CASTROLIND.NS" />
+          <attvalue for="1" value="Oil Gas" />
+          <attvalue for="2" value="#8E44AD" />
+          <attvalue for="3" value="111" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="JSWSTEEL.NS" label="JSWSTEEL">
+        <attvalues>
+          <attvalue for="0" value="JSWSTEEL.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.02193" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.023879" />
+          <attvalue for="10" value="0.349208" />
+          <attvalue for="11" value="0.80271" />
+        </attvalues>
+      </node>
+      <node id="TATASTEEL.NS" label="TATASTEEL">
+        <attvalues>
+          <attvalue for="0" value="TATASTEEL.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.026316" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.026864" />
+          <attvalue for="10" value="0.415505" />
+          <attvalue for="11" value="0.760872" />
+        </attvalues>
+      </node>
+      <node id="SAIL.NS" label="SAIL">
+        <attvalues>
+          <attvalue for="0" value="SAIL.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.026316" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.026864" />
+          <attvalue for="10" value="0.392934" />
+          <attvalue for="11" value="0.735364" />
+        </attvalues>
+      </node>
+      <node id="JINDALSTEL.NS" label="JINDALSTEL">
+        <attvalues>
+          <attvalue for="0" value="JINDALSTEL.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.026316" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.026864" />
+          <attvalue for="10" value="0.40164" />
+          <attvalue for="11" value="0.745005" />
+        </attvalues>
+      </node>
+      <node id="HINDALCO.NS" label="HINDALCO">
+        <attvalues>
+          <attvalue for="0" value="HINDALCO.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6.0" />
+          <attvalue for="7" value="0.026316" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.026864" />
+          <attvalue for="10" value="0.385451" />
+          <attvalue for="11" value="0.726968" />
+        </attvalues>
+      </node>
+      <node id="VEDL.NS" label="VEDL">
+        <attvalues>
+          <attvalue for="0" value="VEDL.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.016532" />
+          <attvalue for="10" value="0.056418" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HINDZINC.NS" label="HINDZINC">
+        <attvalues>
+          <attvalue for="0" value="HINDZINC.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="112" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HINDCOPPER.NS" label="HINDCOPPER">
+        <attvalues>
+          <attvalue for="0" value="HINDCOPPER.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="113" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NMDC.NS" label="NMDC">
+        <attvalues>
+          <attvalue for="0" value="NMDC.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="5.0" />
+          <attvalue for="7" value="0.02193" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.023879" />
+          <attvalue for="10" value="0.305193" />
+          <attvalue for="11" value="0.736547" />
+        </attvalues>
+      </node>
+      <node id="COALINDIA.NS" label="COALINDIA">
+        <attvalues>
+          <attvalue for="0" value="COALINDIA.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="3.0" />
+          <attvalue for="7" value="0.013158" />
+          <attvalue for="8" value="0.000386" />
+          <attvalue for="9" value="0.019537" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.250016" />
+        </attvalues>
+      </node>
+      <node id="ADANIENT.NS" label="ADANIENT">
+        <attvalues>
+          <attvalue for="0" value="ADANIENT.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="114" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GMDCLTD.NS" label="GMDCLTD">
+        <attvalues>
+          <attvalue for="0" value="GMDCLTD.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="115" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="MOIL.NS" label="MOIL">
+        <attvalues>
+          <attvalue for="0" value="MOIL.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="116" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NATIONALUM.NS" label="NATIONALUM">
+        <attvalues>
+          <attvalue for="0" value="NATIONALUM.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="1" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="7.0" />
+          <attvalue for="7" value="0.030702" />
+          <attvalue for="8" value="0.000271" />
+          <attvalue for="9" value="0.030702" />
+          <attvalue for="10" value="0.380521" />
+          <attvalue for="11" value="0.510125" />
+        </attvalues>
+      </node>
+      <node id="RATNAMANI.NS" label="RATNAMANI">
+        <attvalues>
+          <attvalue for="0" value="RATNAMANI.NS" />
+          <attvalue for="1" value="Metals Mining" />
+          <attvalue for="2" value="#7F8C8D" />
+          <attvalue for="3" value="117" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ULTRACEMCO.NS" label="ULTRACEMCO">
+        <attvalues>
+          <attvalue for="0" value="ULTRACEMCO.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.017544" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.017544" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.763586" />
+        </attvalues>
+      </node>
+      <node id="SHREECEM.NS" label="SHREECEM">
+        <attvalues>
+          <attvalue for="0" value="SHREECEM.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.017544" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.017544" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.762988" />
+        </attvalues>
+      </node>
+      <node id="AMBUJACEM.NS" label="AMBUJACEM">
+        <attvalues>
+          <attvalue for="0" value="AMBUJACEM.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.017544" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.017544" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.781799" />
+        </attvalues>
+      </node>
+      <node id="ACC.NS" label="ACC">
+        <attvalues>
+          <attvalue for="0" value="ACC.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.017544" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.017544" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.7866" />
+        </attvalues>
+      </node>
+      <node id="DALBHARAT.NS" label="DALBHARAT">
+        <attvalues>
+          <attvalue for="0" value="DALBHARAT.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="118" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="RAMCOCEM.NS" label="RAMCOCEM">
+        <attvalues>
+          <attvalue for="0" value="RAMCOCEM.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="5" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="4.0" />
+          <attvalue for="7" value="0.017544" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.017544" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.737512" />
+        </attvalues>
+      </node>
+      <node id="JKCEMENT.NS" label="JKCEMENT">
+        <attvalues>
+          <attvalue for="0" value="JKCEMENT.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="119" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BIRLACORPN.NS" label="BIRLACORPN">
+        <attvalues>
+          <attvalue for="0" value="BIRLACORPN.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="120" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HEIDELBERG.NS" label="HEIDELBERG">
+        <attvalues>
+          <attvalue for="0" value="HEIDELBERG.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="121" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="INDIACEM.NS" label="INDIACEM">
+        <attvalues>
+          <attvalue for="0" value="INDIACEM.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="122" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DLF.NS" label="DLF">
+        <attvalues>
+          <attvalue for="0" value="DLF.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="16" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.000734" />
+          <attvalue for="9" value="0.0344" />
+          <attvalue for="10" value="0.00012" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GODREJPROP.NS" label="GODREJPROP">
+        <attvalues>
+          <attvalue for="0" value="GODREJPROP.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="16" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.025063" />
+          <attvalue for="10" value="1.9e-05" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="OBEROIRLTY.NS" label="OBEROIRLTY">
+        <attvalues>
+          <attvalue for="0" value="OBEROIRLTY.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="123" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BRIGADE.NS" label="BRIGADE">
+        <attvalues>
+          <attvalue for="0" value="BRIGADE.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="124" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PRESTIGE.NS" label="PRESTIGE">
+        <attvalues>
+          <attvalue for="0" value="PRESTIGE.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="125" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PHOENIXLTD.NS" label="PHOENIXLTD">
+        <attvalues>
+          <attvalue for="0" value="PHOENIXLTD.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="126" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SOBHA.NS" label="SOBHA">
+        <attvalues>
+          <attvalue for="0" value="SOBHA.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="127" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SUNTECK.NS" label="SUNTECK">
+        <attvalues>
+          <attvalue for="0" value="SUNTECK.NS" />
+          <attvalue for="1" value="Construction Realty" />
+          <attvalue for="2" value="#D35400" />
+          <attvalue for="3" value="128" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PIDILITIND.NS" label="PIDILITIND">
+        <attvalues>
+          <attvalue for="0" value="PIDILITIND.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="6" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.005848" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AARTIIND.NS" label="AARTIIND">
+        <attvalues>
+          <attvalue for="0" value="AARTIIND.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="129" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DEEPAKNTR.NS" label="DEEPAKNTR">
+        <attvalues>
+          <attvalue for="0" value="DEEPAKNTR.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="130" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SRF.NS" label="SRF">
+        <attvalues>
+          <attvalue for="0" value="SRF.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="131" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NAVINFLUOR.NS" label="NAVINFLUOR">
+        <attvalues>
+          <attvalue for="0" value="NAVINFLUOR.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="132" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ALKYLAMINE.NS" label="ALKYLAMINE">
+        <attvalues>
+          <attvalue for="0" value="ALKYLAMINE.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="18" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="FINEORG.NS" label="FINEORG">
+        <attvalues>
+          <attvalue for="0" value="FINEORG.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="133" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="FLUOROCHEM.NS" label="FLUOROCHEM">
+        <attvalues>
+          <attvalue for="0" value="FLUOROCHEM.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="134" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="COROMANDEL.NS" label="COROMANDEL">
+        <attvalues>
+          <attvalue for="0" value="COROMANDEL.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="135" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CHAMBLFERT.NS" label="CHAMBLFERT">
+        <attvalues>
+          <attvalue for="0" value="CHAMBLFERT.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="136" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DEEPAKFERT.NS" label="DEEPAKFERT">
+        <attvalues>
+          <attvalue for="0" value="DEEPAKFERT.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="137" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GNFC.NS" label="GNFC">
+        <attvalues>
+          <attvalue for="0" value="GNFC.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="17" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GSFC.NS" label="GSFC">
+        <attvalues>
+          <attvalue for="0" value="GSFC.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="17" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ATUL.NS" label="ATUL">
+        <attvalues>
+          <attvalue for="0" value="ATUL.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="138" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BALAMINES.NS" label="BALAMINES">
+        <attvalues>
+          <attvalue for="0" value="BALAMINES.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="18" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BAYERCROP.NS" label="BAYERCROP">
+        <attvalues>
+          <attvalue for="0" value="BAYERCROP.NS" />
+          <attvalue for="1" value="Chemicals" />
+          <attvalue for="2" value="#16A085" />
+          <attvalue for="3" value="139" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NTPC.NS" label="NTPC">
+        <attvalues>
+          <attvalue for="0" value="NTPC.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="0.000232" />
+          <attvalue for="9" value="0.014327" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="POWERGRID.NS" label="POWERGRID">
+        <attvalues>
+          <attvalue for="0" value="POWERGRID.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="2" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.010234" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TATAPOWER.NS" label="TATAPOWER">
+        <attvalues>
+          <attvalue for="0" value="TATAPOWER.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="140" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ADANIPOWER.NS" label="ADANIPOWER">
+        <attvalues>
+          <attvalue for="0" value="ADANIPOWER.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="141" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ADANIGREEN.NS" label="ADANIGREEN">
+        <attvalues>
+          <attvalue for="0" value="ADANIGREEN.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="142" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TORNTPOWER.NS" label="TORNTPOWER">
+        <attvalues>
+          <attvalue for="0" value="TORNTPOWER.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="143" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CESC.NS" label="CESC">
+        <attvalues>
+          <attvalue for="0" value="CESC.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="144" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NHPC.NS" label="NHPC">
+        <attvalues>
+          <attvalue for="0" value="NHPC.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="19" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SJVN.NS" label="SJVN">
+        <attvalues>
+          <attvalue for="0" value="SJVN.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="19" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="INOXWIND.NS" label="INOXWIND">
+        <attvalues>
+          <attvalue for="0" value="INOXWIND.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="145" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ORIENTELEC.NS" label="ORIENTELEC">
+        <attvalues>
+          <attvalue for="0" value="ORIENTELEC.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="146" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="RPOWER.NS" label="RPOWER">
+        <attvalues>
+          <attvalue for="0" value="RPOWER.NS" />
+          <attvalue for="1" value="Power Utilities" />
+          <attvalue for="2" value="#2ECC71" />
+          <attvalue for="3" value="147" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BHARTIARTL.NS" label="BHARTIARTL">
+        <attvalues>
+          <attvalue for="0" value="BHARTIARTL.NS" />
+          <attvalue for="1" value="Telecom Media" />
+          <attvalue for="2" value="#E91E63" />
+          <attvalue for="3" value="148" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="IDEA.NS" label="IDEA">
+        <attvalues>
+          <attvalue for="0" value="IDEA.NS" />
+          <attvalue for="1" value="Telecom Media" />
+          <attvalue for="2" value="#E91E63" />
+          <attvalue for="3" value="149" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="HFCL.NS" label="HFCL">
+        <attvalues>
+          <attvalue for="0" value="HFCL.NS" />
+          <attvalue for="1" value="Telecom Media" />
+          <attvalue for="2" value="#E91E63" />
+          <attvalue for="3" value="150" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TTML.NS" label="TTML">
+        <attvalues>
+          <attvalue for="0" value="TTML.NS" />
+          <attvalue for="1" value="Telecom Media" />
+          <attvalue for="2" value="#E91E63" />
+          <attvalue for="3" value="151" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ZEEL.NS" label="ZEEL">
+        <attvalues>
+          <attvalue for="0" value="ZEEL.NS" />
+          <attvalue for="1" value="Telecom Media" />
+          <attvalue for="2" value="#E91E63" />
+          <attvalue for="3" value="152" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="SUNTV.NS" label="SUNTV">
+        <attvalues>
+          <attvalue for="0" value="SUNTV.NS" />
+          <attvalue for="1" value="Telecom Media" />
+          <attvalue for="2" value="#E91E63" />
+          <attvalue for="3" value="153" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="NETWORK18.NS" label="NETWORK18">
+        <attvalues>
+          <attvalue for="0" value="NETWORK18.NS" />
+          <attvalue for="1" value="Telecom Media" />
+          <attvalue for="2" value="#E91E63" />
+          <attvalue for="3" value="154" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ONMOBILE.NS" label="ONMOBILE">
+        <attvalues>
+          <attvalue for="0" value="ONMOBILE.NS" />
+          <attvalue for="1" value="Telecom Media" />
+          <attvalue for="2" value="#E91E63" />
+          <attvalue for="3" value="155" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ASIANPAINT.NS" label="ASIANPAINT">
+        <attvalues>
+          <attvalue for="0" value="ASIANPAINT.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="6" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.005848" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BERGEPAINT.NS" label="BERGEPAINT">
+        <attvalues>
+          <attvalue for="0" value="BERGEPAINT.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="6" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="2.0" />
+          <attvalue for="7" value="0.008772" />
+          <attvalue for="8" value="3.9e-05" />
+          <attvalue for="9" value="0.008772" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="DIXON.NS" label="DIXON">
+        <attvalues>
+          <attvalue for="0" value="DIXON.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="156" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="WHIRLPOOL.NS" label="WHIRLPOOL">
+        <attvalues>
+          <attvalue for="0" value="WHIRLPOOL.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="157" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="VGUARD.NS" label="VGUARD">
+        <attvalues>
+          <attvalue for="0" value="VGUARD.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="158" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BLUESTARCO.NS" label="BLUESTARCO">
+        <attvalues>
+          <attvalue for="0" value="BLUESTARCO.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="159" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="AMBER.NS" label="AMBER">
+        <attvalues>
+          <attvalue for="0" value="AMBER.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="160" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CROMPTON.NS" label="CROMPTON">
+        <attvalues>
+          <attvalue for="0" value="CROMPTON.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="161" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TRENT.NS" label="TRENT">
+        <attvalues>
+          <attvalue for="0" value="TRENT.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="162" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="PAGEIND.NS" label="PAGEIND">
+        <attvalues>
+          <attvalue for="0" value="PAGEIND.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="163" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="TITAN.NS" label="TITAN">
+        <attvalues>
+          <attvalue for="0" value="TITAN.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="164" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BATAINDIA.NS" label="BATAINDIA">
+        <attvalues>
+          <attvalue for="0" value="BATAINDIA.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="165" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="INDHOTEL.NS" label="INDHOTEL">
+        <attvalues>
+          <attvalue for="0" value="INDHOTEL.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="21" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="EIHOTEL.NS" label="EIHOTEL">
+        <attvalues>
+          <attvalue for="0" value="EIHOTEL.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="20" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="LEMONTREE.NS" label="LEMONTREE">
+        <attvalues>
+          <attvalue for="0" value="LEMONTREE.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="21" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CHALET.NS" label="CHALET">
+        <attvalues>
+          <attvalue for="0" value="CHALET.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="20" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="1.0" />
+          <attvalue for="7" value="0.004386" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.004386" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="BLUEDART.NS" label="BLUEDART">
+        <attvalues>
+          <attvalue for="0" value="BLUEDART.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="166" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="CONCOR.NS" label="CONCOR">
+        <attvalues>
+          <attvalue for="0" value="CONCOR.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="167" />
+          <attvalue for="4" value="2" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="ALLCARGO.NS" label="ALLCARGO">
+        <attvalues>
+          <attvalue for="0" value="ALLCARGO.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="168" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+      <node id="GESHIP.NS" label="GESHIP">
+        <attvalues>
+          <attvalue for="0" value="GESHIP.NS" />
+          <attvalue for="1" value="Consumer Durables Services" />
+          <attvalue for="2" value="#FF5722" />
+          <attvalue for="3" value="169" />
+          <attvalue for="4" value="1" />
+          <attvalue for="5" value="0" />
+          <attvalue for="6" value="0.0" />
+          <attvalue for="7" value="0.0" />
+          <attvalue for="8" value="0.0" />
+          <attvalue for="9" value="0.0" />
+          <attvalue for="10" value="0.0" />
+          <attvalue for="11" value="0.0" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="HDFCBANK.NS" target="ICICIBANK.NS" id="0" weight="0.6083" />
+      <edge source="HDFCBANK.NS" target="KOTAKBANK.NS" id="1" weight="0.5645" />
+      <edge source="ICICIBANK.NS" target="AXISBANK.NS" id="2" weight="0.7051" />
+      <edge source="ICICIBANK.NS" target="SBIN.NS" id="3" weight="0.6657" />
+      <edge source="ICICIBANK.NS" target="INDUSINDBK.NS" id="4" weight="0.5622" />
+      <edge source="ICICIBANK.NS" target="FEDERALBNK.NS" id="5" weight="0.5829" />
+      <edge source="AXISBANK.NS" target="SBIN.NS" id="6" weight="0.6055" />
+      <edge source="AXISBANK.NS" target="INDUSINDBK.NS" id="7" weight="0.554" />
+      <edge source="AXISBANK.NS" target="FEDERALBNK.NS" id="8" weight="0.6071" />
+      <edge source="AXISBANK.NS" target="LICHSGFIN.NS" id="9" weight="0.5515" />
+      <edge source="SBIN.NS" target="INDUSINDBK.NS" id="10" weight="0.5765" />
+      <edge source="SBIN.NS" target="FEDERALBNK.NS" id="11" weight="0.6303" />
+      <edge source="SBIN.NS" target="BANKBARODA.NS" id="12" weight="0.6714" />
+      <edge source="SBIN.NS" target="CANBK.NS" id="13" weight="0.6316" />
+      <edge source="SBIN.NS" target="PNB.NS" id="14" weight="0.5909" />
+      <edge source="SBIN.NS" target="LICHSGFIN.NS" id="15" weight="0.5905" />
+      <edge source="SBIN.NS" target="DLF.NS" id="16" weight="0.5717" />
+      <edge source="INDUSINDBK.NS" target="FEDERALBNK.NS" id="17" weight="0.6145" />
+      <edge source="FEDERALBNK.NS" target="BANDHANBNK.NS" id="18" weight="0.5792" />
+      <edge source="FEDERALBNK.NS" target="IDFCFIRSTB.NS" id="19" weight="0.6318" />
+      <edge source="FEDERALBNK.NS" target="BANKBARODA.NS" id="20" weight="0.6155" />
+      <edge source="FEDERALBNK.NS" target="CANBK.NS" id="21" weight="0.5982" />
+      <edge source="FEDERALBNK.NS" target="PNB.NS" id="22" weight="0.5543" />
+      <edge source="FEDERALBNK.NS" target="BAJFINANCE.NS" id="23" weight="0.5508" />
+      <edge source="FEDERALBNK.NS" target="LICHSGFIN.NS" id="24" weight="0.595" />
+      <edge source="BANKBARODA.NS" target="CANBK.NS" id="25" weight="0.7195" />
+      <edge source="BANKBARODA.NS" target="BANKINDIA.NS" id="26" weight="0.6313" />
+      <edge source="BANKBARODA.NS" target="PNB.NS" id="27" weight="0.7455" />
+      <edge source="BANKBARODA.NS" target="UNIONBANK.NS" id="28" weight="0.6684" />
+      <edge source="BANKBARODA.NS" target="LICHSGFIN.NS" id="29" weight="0.5642" />
+      <edge source="CANBK.NS" target="PNB.NS" id="30" weight="0.7209" />
+      <edge source="CANBK.NS" target="UNIONBANK.NS" id="31" weight="0.6257" />
+      <edge source="BANKINDIA.NS" target="PNB.NS" id="32" weight="0.5876" />
+      <edge source="BANKINDIA.NS" target="UNIONBANK.NS" id="33" weight="0.643" />
+      <edge source="PNB.NS" target="UNIONBANK.NS" id="34" weight="0.6709" />
+      <edge source="BAJFINANCE.NS" target="BAJAJFINSV.NS" id="35" weight="0.7619" />
+      <edge source="CHOLAFIN.NS" target="M&amp;MFIN.NS" id="36" weight="0.5994" />
+      <edge source="MUTHOOTFIN.NS" target="MANAPPURAM.NS" id="37" weight="0.5779" />
+      <edge source="LICHSGFIN.NS" target="M&amp;MFIN.NS" id="38" weight="0.5818" />
+      <edge source="GICRE.NS" target="NIACL.NS" id="39" weight="0.6365" />
+      <edge source="BSE.NS" target="CDSL.NS" id="40" weight="0.5573" />
+      <edge source="TCS.NS" target="INFY.NS" id="41" weight="0.5929" />
+      <edge source="TCS.NS" target="HCLTECH.NS" id="42" weight="0.555" />
+      <edge source="INFY.NS" target="HCLTECH.NS" id="43" weight="0.6248" />
+      <edge source="INFY.NS" target="WIPRO.NS" id="44" weight="0.6009" />
+      <edge source="HCLTECH.NS" target="WIPRO.NS" id="45" weight="0.5561" />
+      <edge source="HCLTECH.NS" target="TECHM.NS" id="46" weight="0.606" />
+      <edge source="DRREDDY.NS" target="CIPLA.NS" id="47" weight="0.5968" />
+      <edge source="CIPLA.NS" target="LUPIN.NS" id="48" weight="0.5697" />
+      <edge source="AUROPHARMA.NS" target="LUPIN.NS" id="49" weight="0.5846" />
+      <edge source="AUROPHARMA.NS" target="GLENMARK.NS" id="50" weight="0.5689" />
+      <edge source="BAJAJ-AUTO.NS" target="HEROMOTOCO.NS" id="51" weight="0.6304" />
+      <edge source="ASHOKLEY.NS" target="BHARATFORG.NS" id="52" weight="0.6038" />
+      <edge source="APOLLOTYRE.NS" target="EXIDEIND.NS" id="53" weight="0.579" />
+      <edge source="HAL.NS" target="BDL.NS" id="54" weight="0.6014" />
+      <edge source="ONGC.NS" target="IOC.NS" id="55" weight="0.6508" />
+      <edge source="ONGC.NS" target="GAIL.NS" id="56" weight="0.6133" />
+      <edge source="ONGC.NS" target="COALINDIA.NS" id="57" weight="0.611" />
+      <edge source="BPCL.NS" target="HINDPETRO.NS" id="58" weight="0.6851" />
+      <edge source="BPCL.NS" target="IOC.NS" id="59" weight="0.6624" />
+      <edge source="HINDPETRO.NS" target="IOC.NS" id="60" weight="0.7027" />
+      <edge source="IOC.NS" target="GAIL.NS" id="61" weight="0.6198" />
+      <edge source="IOC.NS" target="COALINDIA.NS" id="62" weight="0.6373" />
+      <edge source="IGL.NS" target="MGL.NS" id="63" weight="0.6613" />
+      <edge source="JSWSTEEL.NS" target="TATASTEEL.NS" id="64" weight="0.7654" />
+      <edge source="JSWSTEEL.NS" target="SAIL.NS" id="65" weight="0.6783" />
+      <edge source="JSWSTEEL.NS" target="JINDALSTEL.NS" id="66" weight="0.7267" />
+      <edge source="JSWSTEEL.NS" target="HINDALCO.NS" id="67" weight="0.6461" />
+      <edge source="JSWSTEEL.NS" target="NATIONALUM.NS" id="68" weight="0.5549" />
+      <edge source="TATASTEEL.NS" target="SAIL.NS" id="69" weight="0.7474" />
+      <edge source="TATASTEEL.NS" target="JINDALSTEL.NS" id="70" weight="0.7768" />
+      <edge source="TATASTEEL.NS" target="HINDALCO.NS" id="71" weight="0.7383" />
+      <edge source="TATASTEEL.NS" target="NMDC.NS" id="72" weight="0.6178" />
+      <edge source="TATASTEEL.NS" target="NATIONALUM.NS" id="73" weight="0.642" />
+      <edge source="SAIL.NS" target="JINDALSTEL.NS" id="74" weight="0.7055" />
+      <edge source="SAIL.NS" target="HINDALCO.NS" id="75" weight="0.5955" />
+      <edge source="SAIL.NS" target="NMDC.NS" id="76" weight="0.6033" />
+      <edge source="SAIL.NS" target="NATIONALUM.NS" id="77" weight="0.6821" />
+      <edge source="JINDALSTEL.NS" target="HINDALCO.NS" id="78" weight="0.6909" />
+      <edge source="JINDALSTEL.NS" target="NMDC.NS" id="79" weight="0.5773" />
+      <edge source="JINDALSTEL.NS" target="NATIONALUM.NS" id="80" weight="0.6335" />
+      <edge source="HINDALCO.NS" target="NMDC.NS" id="81" weight="0.5669" />
+      <edge source="HINDALCO.NS" target="NATIONALUM.NS" id="82" weight="0.6792" />
+      <edge source="VEDL.NS" target="NATIONALUM.NS" id="83" weight="0.5675" />
+      <edge source="NMDC.NS" target="NATIONALUM.NS" id="84" weight="0.5887" />
+      <edge source="COALINDIA.NS" target="NTPC.NS" id="85" weight="0.6089" />
+      <edge source="ULTRACEMCO.NS" target="SHREECEM.NS" id="86" weight="0.679" />
+      <edge source="ULTRACEMCO.NS" target="AMBUJACEM.NS" id="87" weight="0.6534" />
+      <edge source="ULTRACEMCO.NS" target="ACC.NS" id="88" weight="0.6655" />
+      <edge source="ULTRACEMCO.NS" target="RAMCOCEM.NS" id="89" weight="0.5683" />
+      <edge source="SHREECEM.NS" target="AMBUJACEM.NS" id="90" weight="0.6351" />
+      <edge source="SHREECEM.NS" target="ACC.NS" id="91" weight="0.6411" />
+      <edge source="SHREECEM.NS" target="RAMCOCEM.NS" id="92" weight="0.6056" />
+      <edge source="AMBUJACEM.NS" target="ACC.NS" id="93" weight="0.8437" />
+      <edge source="AMBUJACEM.NS" target="RAMCOCEM.NS" id="94" weight="0.591" />
+      <edge source="ACC.NS" target="RAMCOCEM.NS" id="95" weight="0.6095" />
+      <edge source="DLF.NS" target="GODREJPROP.NS" id="96" weight="0.5924" />
+      <edge source="PIDILITIND.NS" target="BERGEPAINT.NS" id="97" weight="0.5527" />
+      <edge source="ALKYLAMINE.NS" target="BALAMINES.NS" id="98" weight="0.578" />
+      <edge source="GNFC.NS" target="GSFC.NS" id="99" weight="0.6001" />
+      <edge source="NTPC.NS" target="POWERGRID.NS" id="100" weight="0.5816" />
+      <edge source="NHPC.NS" target="SJVN.NS" id="101" weight="0.643" />
+      <edge source="ASIANPAINT.NS" target="BERGEPAINT.NS" id="102" weight="0.6379" />
+      <edge source="INDHOTEL.NS" target="LEMONTREE.NS" id="103" weight="0.5654" />
+      <edge source="EIHOTEL.NS" target="CHALET.NS" id="104" weight="0.564" />
+    </edges>
+  </graph>
+</gexf>

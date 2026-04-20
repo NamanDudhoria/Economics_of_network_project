@@ -1,0 +1,14 @@
+Sector,n_stocks,avg_ann_return,avg_volatility,avg_sharpe,avg_beta,avg_max_drawdown
+Automobile,16,0.3008,0.3565,0.8309,0.9224,-0.4951
+Capital Goods,22,0.4364,0.387,1.0992,0.7849,-0.5055
+Chemicals,16,0.4044,0.3914,1.0046,0.8241,-0.4665
+Construction Realty,18,0.2956,0.3858,0.759,0.911,-0.5154
+Consumer Durables Services,21,0.2603,0.3628,0.6918,0.7505,-0.5019
+FMCG,15,0.2245,0.3062,0.7205,0.6575,-0.4135
+Financial Services,34,0.2625,0.4167,0.6236,1.1282,-0.6029
+Healthcare,21,0.2619,0.3523,0.7936,0.5698,-0.448
+Information Technology,16,0.4292,0.3702,1.1162,0.8158,-0.4996
+Metals Mining,15,0.4706,0.4341,1.0702,1.0768,-0.541
+Oil Gas,15,0.2572,0.3838,0.6368,0.8052,-0.5289
+Power Utilities,12,0.4955,0.417,1.15,0.709,-0.4973
+Telecom Media,8,0.4659,0.5552,0.8338,0.9031,-0.5945
